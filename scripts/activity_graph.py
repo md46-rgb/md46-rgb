@@ -55,5 +55,6 @@ def draw(days, title):
 if __name__ == "__main__":
     user, output = sys.argv[1:3]
     svg = draw(fetch(user), "MD MAHFUJ \u2014 Contributions, last 31 days")
+    os.makedirs(os.path.dirname(output) or ".", exist_ok=True)
     with open(output, "w", encoding="utf-8") as f:
         f.write(svg)
