@@ -24,6 +24,14 @@
 
 <div align="center">
 
+<img src="assets/blue-dragon.webp" alt="Animated black dragon filling the screen with blue fire" width="100%" />
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<div align="center">
+
 ## TECH ARSENAL
 
 ### AI / Machine Learning
