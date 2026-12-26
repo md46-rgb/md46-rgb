@@ -148,7 +148,7 @@ if __name__ == "__main__":
 
 ## THE GOLDEN DRAGON
 
-<img src="https://ai-thumbnails.s3.amazonaws.com/editor/c7762716-8745-4095-95c6-63d546db2697/2b2937ff-f355-4cd7-b690-5182e2a29c79.jpeg" alt="Golden dragon with spread wings" width="100%" />
+<img src="assets/dragon.webp" alt="Animated golden dragon beating its wings and breathing fire" width="100%" />
 
 </div>
 
