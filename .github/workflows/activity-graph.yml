@@ -1,0 +1,29 @@
+name: Update activity graph
+on:
+  schedule:
+    - cron: "23 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/activity_graph.py, .github/workflows/activity-graph.yml]
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the graph
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/activity_graph.py md46-rgb assets/activity.svg
+      - name: Save it if it changed
+        run: |
+          git add assets/activity.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update activity graph"
+          git pull --rebase
+          git push
