@@ -24,57 +24,6 @@
 
 <div align="center">
 
-## SYSTEM BOOT: MD MAHFUJ
-
-```python
-#!/usr/bin/env python3
-# =================================================================
-#         DEVELOPER PROFILE -- md46-rgb [CLASSIFIED]
-# =================================================================
-
-class MDMahfuj:
-
-    identity     = "MD MAHFUJ"
-    handle       = "md46-rgb"
-    location     = "Bangladesh"
-    mission      = "Build AI systems that redefine what is possible"
-
-    stack = {
-        "AI/ML"       : ["PyTorch", "TensorFlow", "HuggingFace", "LangChain", "RAG"],
-        "Backend"     : ["Python", "FastAPI", "Node.js"],
-        "Frontend"    : ["React", "Next.js", "TypeScript", "TailwindCSS"],
-        "Cloud/Ops"   : ["Docker", "Kubernetes", "GCP", "GitHub Actions"],
-        "Databases"   : ["PostgreSQL", "MongoDB", "Redis", "Pinecone"],
-        "Tools"       : ["Git", "VS Code", "Linux", "Neovim"],
-    }
-
-    currently_building = [
-        "LLM-powered autonomous agents",
-        "High-performance AI APIs",
-        "Full-stack AI web applications",
-    ]
-
-    life_motto = "Code is poetry. Ship what matters."
-
-    def contact(self):
-        return {
-            "email"  : "mahfujm4696@gmail.com",
-            "github" : "https://github.com/md46-rgb",
-        }
-
-if __name__ == "__main__":
-    dev = MDMahfuj()
-    print(f">>> Initializing {dev.identity}...")
-    print(f">>> Stack loaded: {len(dev.stack)} domains mastered")
-    print(f">>> Status: ACTIVELY BUILDING")
-```
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<div align="center">
-
 ## TECH ARSENAL
 
 ### AI / Machine Learning
