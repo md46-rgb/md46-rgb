@@ -1,0 +1,33 @@
+name: Build blue dragon animation
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/blue-dragon.yml]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Turn the clip into a looping image
+        env:
+          CLIP: "https://videogen.vidiq.com/c7762716-8745-4095-95c6-63d546db2697/5e11ae25-a387-485e-b290-28eede830320_ai-proxy:minimax:MiniMax-H3-Lite:478215777501408_f5200df8-da91-4e4f-bb94-c8995cb371ea.mp4"
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          curl -fsSL --retry 3 -o /tmp/dragon.mp4 "$CLIP"
+          for q in 74 62 50; do
+            ffmpeg -v error -y -i /tmp/dragon.mp4 -an -vf "fps=20,scale=1000:-2:flags=lanczos" -c:v libwebp_anim -loop 0 -quality $q -compression_level 6 assets/blue-dragon.webp
+            size=$(stat -c %s assets/blue-dragon.webp); echo "quality $q size $size"
+            [ "$size" -lt 6500000 ] && break
+          done
+      - name: Save it
+        run: |
+          git add assets/blue-dragon.webp
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add blue dragon animation"
+          git pull --rebase
+          git push
