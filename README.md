@@ -162,7 +162,7 @@ if __name__ == "__main__":
 
 ## COMMIT ACTIVITY
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=md46-rgb&bg_color=0D1117&color=00F7FF&line=FF00FF&point=FFFFFF&area=true&area_color=00F7FF&hide_border=true&custom_title=MD%20MAHFUJ%20%E2%80%94%20Contribution%20Graph" width="100%" />
+<img src="assets/activity.svg" alt="MD MAHFUJ contributions, last 31 days" width="100%" />
 
 </div>
 
