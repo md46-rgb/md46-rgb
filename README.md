@@ -146,13 +146,9 @@ if __name__ == "__main__":
 
 <div align="center">
 
-## CONTRIBUTION MATRIX
+## THE GOLDEN DRAGON
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</picture>
+<img src="https://ai-thumbnails.s3.amazonaws.com/editor/c7762716-8745-4095-95c6-63d546db2697/2b2937ff-f355-4cd7-b690-5182e2a29c79.jpeg" alt="Golden dragon with spread wings" width="100%" />
 
 </div>
 
